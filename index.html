@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LumiWear everyday essentials — a fictional retail demo store.">
+  <title>LumiWear — Everyday, considered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="catalog">
+  <div class="announcement">Free standard shipping on demo orders over $150</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LumiWear home">LUMIWEAR</a>
+    <nav aria-label="Primary navigation">
+      <a href="#shop">Shop</a>
+      <a href="policy.html">Returns</a>
+      <a href="#about">Our approach</a>
+    </nav>
+    <button class="header-action" type="button" data-demo-help>Need help?</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW SEASON · 2026</p>
+        <h1>Everyday pieces,<br>quietly considered.</h1>
+        <p>Soft structure, useful layers and an uncomplicated palette—designed for the rhythm of real life.</p>
+        <a class="button button-dark" href="#shop">Explore the collection</a>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="assets/products/LW-TRENCH-007-urban-khaki.png" alt="LumiWear longline trench coat in urban khaki">
+        <span class="image-note">THE CITYLIGHT TRENCH</span>
+      </div>
+    </section>
+
+    <section class="trust-row" aria-label="Store benefits">
+      <div><span>01</span><strong>Thoughtful fabrics</strong><small>Comfort selected for daily wear</small></div>
+      <div><span>02</span><strong>30-day returns</strong><small>On eligible, unworn items</small></div>
+      <div><span>03</span><strong>Support that listens</strong><small>Daily, 9 AM–10 PM ET</small></div>
+    </section>
+
+    <section class="collection" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Designed to work together</h2>
+        </div>
+        <p>Ten versatile pieces for commuting, weekends and everything between.</p>
+      </div>
+
+      <div class="catalog-tools">
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter is-active" type="button" data-category="">All</button>
+          <button class="filter" type="button" data-category="Tops">Tops</button>
+          <button class="filter" type="button" data-category="Bottoms">Bottoms</button>
+          <button class="filter" type="button" data-category="Dresses">Dresses</button>
+          <button class="filter" type="button" data-category="Outerwear">Outerwear</button>
+          <button class="filter" type="button" data-category="Accessories">Accessories</button>
+        </div>
+        <label class="search"><span class="sr-only">Search products</span><input type="search" placeholder="Search the collection" data-search></label>
+      </div>
+
+      <div class="status-message" data-status>Loading the collection…</div>
+      <div class="product-grid" data-product-grid aria-live="polite"></div>
+    </section>
+
+    <section class="story" id="about">
+      <div class="story-image"><img src="assets/products/LW-KNIT-003-soft-oatmeal.png" alt="Fine-rib knit top in soft oatmeal"></div>
+      <div class="story-copy">
+        <p class="eyebrow">OUR APPROACH</p>
+        <h2>Fewer distractions.<br>Better daily choices.</h2>
+        <p>LumiWear is a fictional retail brand built to demonstrate a connected customer experience—from product discovery to order support. Every item, customer and order shown here is demo data.</p>
+        <a class="text-link" href="policy.html">Read our return policy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand brand-footer" href="index.html">LUMIWEAR</a>
+    <p>A fictional retail experience created for an AI customer-service demonstration.</p>
+    <div><a href="policy.html">Returns & exchanges</a><a href="#shop">Shop</a></div>
+    <small>© 2026 LumiWear Demo. No real purchases are processed.</small>
+  </footer>
+
+  <div class="demo-toast" data-toast role="status">Sobot chat will be connected in the next setup step.</div>
+  <script src="app.js" defer></script>
+</body>
+</html>
